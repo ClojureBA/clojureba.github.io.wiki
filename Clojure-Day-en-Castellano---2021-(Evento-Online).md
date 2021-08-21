@@ -19,7 +19,7 @@ Por favor, agregá la tuya al pie de la tabla.
 
 Título | Autor | Nivel | Palabras clave | Resumen
 --------- | --------| ------| ---- | ---------
-"Clojure CLI en Debian" | Leandro Doctors (allentiak) | Intermedio | Empaquetado/packaging, Clojure, CLI, Debian, GSoC | (TBD)
+"Empaquetando Clojure CLI para Debian" | Leandro Doctors (allentiak) | Intermedio | Empaquetado/packaging, Clojure, CLI, Debian, GSoC | (TBD)
 "Introducción básica en Clojure" | Andros Fenollosa | Inicial | Clojure, Map, Reduce, Filter, S-expression | (TBD)
 (Tu charla acá) | (TBD) | (TDB) | Clojure | (TBD)
 
