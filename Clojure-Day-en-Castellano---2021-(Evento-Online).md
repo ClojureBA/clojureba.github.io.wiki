@@ -30,7 +30,6 @@ Por favor, agregá la tuya al pie de la tabla.
 
 Título | Autor | Nivel | Palabras clave | Resumen
 --------- | --------| ------| ---- | ---------
-"Introducción a Clojure" | (TBD) | Inicial | Clojure | (TBD)
 "Arquitectura Hexagonal con Duct" | (TBD) | Intermedio/Avanzado | Clojure, Duct, Arquitectura | (TBD)
 "Migrando de Leiningen a Clojure CLI" | (TBD) | Inicial | Clojure | (TBD)
 "Compilando nativamente con GraalVM" | (TBD) | Inicial | Clojure | (TBD)
