@@ -7,10 +7,10 @@ Organizado por el Grupo [Clojure Hispano (https://t.me/clojure_hispano)](https:/
 22 de Septiembre 2021
 
 ## Hora
-TBD
+TBD (actualmente en votación)
 
 ## Dónde
-(Online)
+Online (mecanismo exacto: TBD)
 
 ## Sesiones propuestas
 
