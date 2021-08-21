@@ -16,5 +16,6 @@ Online (mecanismo exacto: TBD)
 
 Las siguientes son sólo propuestas. No quiere decir que vayan a darse.
 
-- "Clojure CLI en Debian" (Leandro Doctors)
-
+Título | Autor | Nivel | Palabras clave | Resumen
+--------- | --------| ------| ---- | ---------
+"Clojure CLI en Debian" | Leandro Doctors (allentiak) | Intermedio | Empaquetado/packaging, Clojure, CLI, Debian, GSoC | (TBD)
