@@ -1,5 +1,8 @@
 # Clojure Day en Castellano - 2021
 
+Un día de charlas en castellano acerca de Clojure.
+Organizado por el Grupo [Clojure Hispano (https://t.me/clojure_hispano)](https://t.me/clojure_hispano). 
+
 ## Fecha
 22 de Septiembre 2021
 
