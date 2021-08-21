@@ -12,7 +12,9 @@ TBD (actualmente en votación)
 ## Dónde
 Online (mecanismo exacto: TBD)
 
-## Sesiones propuestas (no quiere decir que vayan a darse todas)
+## Sesiones propuestas
+
+Las siguientes son sólo propuestas. No quiere decir que vayan a darse.
 
 - "Clojure CLI en Debian" (Leandro Doctors)
 
