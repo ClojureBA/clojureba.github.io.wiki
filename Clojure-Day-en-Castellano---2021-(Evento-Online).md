@@ -4,7 +4,7 @@
 22 de Septiembre 2021
 
 ## Hora
-16:00 UTC
+TBD
 
 ## Dónde
 (Online)
