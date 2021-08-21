@@ -15,7 +15,17 @@ Online (mecanismo exacto: TBD)
 ## Sesiones propuestas
 
 Las siguientes son sólo propuestas. No quiere decir que vayan a darse.
+Por favor, agregá la tuya al pie de la tabla.
 
 Título | Autor | Nivel | Palabras clave | Resumen
 --------- | --------| ------| ---- | ---------
 "Clojure CLI en Debian" | Leandro Doctors (allentiak) | Intermedio | Empaquetado/packaging, Clojure, CLI, Debian, GSoC | (TBD)
+
+## Sesiones pedidas
+
+Las siguientes son sólo solicitudes. No quiere decir que vayan a darse.
+Por favor, agregá la tuya al pie de la tabla.
+
+Título | Autor | Nivel | Palabras clave | Resumen
+--------- | --------| ------| ---- | ---------
+"Introducción a Clojure" | TBD | Inicial | Clojure, | (TBD)
