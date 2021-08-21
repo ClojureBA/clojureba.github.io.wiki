@@ -28,5 +28,5 @@ Por favor, agregá la tuya al pie de la tabla.
 
 Título | Autor | Nivel | Palabras clave | Resumen
 --------- | --------| ------| ---- | ---------
-"Introducción a Clojure" | TBD | Inicial | Clojure, | (TBD)
+"Introducción a Clojure" | TBD | Inicial | Clojure | (TBD)
 "Arquitectura Hexagonal con Duct" | TBD | Medio/Avanzado | Clojure, Duct, Arquitectura | TBD
