@@ -21,6 +21,7 @@ Título | Autor | Nivel | Palabras clave | Resumen
 --------- | --------| ------| ---- | ---------
 "Empaquetando Clojure CLI para Debian" | Leandro Doctors (allentiak) | Intermedio | Empaquetado/packaging, Clojure, CLI, Debian, GSoC | (TBD)
 "Introducción básica en Clojure" | Andros Fenollosa | Inicial | Clojure, Map, Reduce, Filter, S-expression | (TBD)
+"Clojure, Java, jars y main" | Jesús Gómez (jgomo3) | Básico | Clojure, Java, jar, main | Desarrollo de una aplicación en Clojure que «interopere» con Java, y distribuirlo como un archivo jar.
 (Tu charla acá) | (TBD) | (TDB) | Clojure | (TBD)
 
 ## Sesiones pedidas
