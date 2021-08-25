@@ -22,6 +22,7 @@ Título | Autor | Nivel | Palabras clave | Resumen
 "Empaquetando Clojure CLI para Debian" | Leandro Doctors (allentiak) | Intermedio | Empaquetado/packaging, Clojure, CLI, Debian, GSoC | (TBD)
 "Introducción básica en Clojure" | Andros Fenollosa | Inicial | Clojure, Map, Reduce, Filter, S-expression | (TBD)
 "Clojure, Java, jars y main" | Jesús Gómez (jgomo3) | Básico | Clojure, Java, jar, main | Desarrollo de una aplicación en Clojure que «interopere» con Java, y distribuirlo como un archivo jar.
+"Arquitectura Hexagonal con Duct" | Iñaki Arenaza | Intermedio/Avanzado | Clojure, Duct, Arquitectura | Introducción a la Arquitectura Hexagonal y al framework Duct, incluyendo una implementación de demo.
 (Tu charla acá) | (TBD) | (TDB) | Clojure | (TBD)
 
 ## Sesiones pedidas
@@ -31,7 +32,6 @@ Por favor, agregá la tuya al pie de la tabla.
 
 Título | Autor | Nivel | Palabras clave | Resumen
 --------- | --------| ------| ---- | ---------
-"Arquitectura Hexagonal con Duct" | (TBD) | Intermedio/Avanzado | Clojure, Duct, Arquitectura | (TBD)
 "Migrando de Leiningen a Clojure CLI" | (TBD) | Inicial | Clojure | (TBD)
 "Compilando nativamente con GraalVM" | (TBD) | Inicial | Clojure | (TBD)
 (Tu charla acá) | (TBD) | (TDB) | Clojure | (TBD)
