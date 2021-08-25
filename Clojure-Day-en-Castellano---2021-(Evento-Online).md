@@ -1,7 +1,7 @@
 # Clojure Day en Castellano - 2021
 
 Un día de charlas en castellano acerca de Clojure.
-Organizado por el Grupo [Clojure Hispano (https://t.me/clojure_hispano)](https://t.me/clojure_hispano). 
+Organizado por el Grupo [Clojure Hispano (https://t.me/clojure_hispano)](https://t.me/clojure_hispano).
 
 ## Fecha
 22 de Septiembre 2021
@@ -23,7 +23,7 @@ Título | Autor | Nivel | Palabras clave | Resumen
 "Introducción básica en Clojure" | Andros Fenollosa | Inicial | Clojure, Map, Reduce, Filter, S-expression | (TBD)
 "Clojure, Java, jars y main" | Jesús Gómez (jgomo3) | Básico | Clojure, Java, jar, main | Desarrollo de una aplicación en Clojure que «interopere» con Java, y distribuirlo como un archivo jar.
 "Arquitectura Hexagonal con Duct" | Iñaki Arenaza | Intermedio/Avanzado | Clojure, Duct, Arquitectura | Introducción a la Arquitectura Hexagonal y al framework Duct, incluyendo una implementación de demo.
-"Aplicaciones serverless en clojure" | Dan Loaiza (papachan) | Avanzado | Clojurescript | (TBD)
+"Aplicaciones serverless en clojure" | Dan Loaiza (papachan) | Avanzado | Clojurescript | Demo de una app en clojurescript para ser utilizada en aws lambda o azure function.
 
 ## Sesiones pedidas
 
